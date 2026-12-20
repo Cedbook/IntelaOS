@@ -1,3 +1,7 @@
+
+
+<img width="600" height="auto" alt="i dont know" src="https://github.com/user-attachments/assets/aa192bc5-e3bb-4a74-9b95-3fe82032bfec" />
+
 ## this is the release of intela and intela OS v1.0.0
 <img width="600" height="auto" alt="IMG_9699" src="https://github.com/user-attachments/assets/29a77a27-99d6-43fe-831e-fd3d24c4ddc7" />
 
