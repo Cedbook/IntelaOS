@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="300" viewBox="0 0 1500 300" role="img" aria-label="Color palette">
+<style>
+.pt{fill:#14307F}.ps{fill:#5C74B0}
+@media (prefers-color-scheme:dark){.pt{fill:#E6EEFF}.ps{fill:#9FB6F0}}
+.sw{animation:swin 7s cubic-bezier(.2,.9,.25,1) infinite backwards}
+@keyframes swin{0%{opacity:0;transform:translateY(40px) scale(.8)}12%,100%{opacity:1;transform:none}}
+.bb{animation:bb 5s ease-in-out infinite}
+@keyframes bb{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g class="sw" style="animation-delay:0.00s"><g class="bb" style="animation-delay:0.0s">
+<rect x="80.0" y="40" width="200" height="160" rx="30" fill="#19C7B4" stroke="#8FA5D8" stroke-opacity=".5"/>
+<text x="180.0" y="236" text-anchor="middle" font-family="Inter,'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" class="pt">Teal</text>
+<text x="180.0" y="264" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="18" class="ps">#19C7B4</text></g></g><g class="sw" style="animation-delay:0.15s"><g class="bb" style="animation-delay:-0.9s">
+<rect x="308.0" y="40" width="200" height="160" rx="30" fill="#2F6BFF" stroke="#8FA5D8" stroke-opacity=".5"/>
+<text x="408.0" y="236" text-anchor="middle" font-family="Inter,'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" class="pt">Blue</text>
+<text x="408.0" y="264" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="18" class="ps">#2F6BFF</text></g></g><g class="sw" style="animation-delay:0.30s"><g class="bb" style="animation-delay:-1.8s">
+<rect x="536.0" y="40" width="200" height="160" rx="30" fill="#14307F" stroke="#8FA5D8" stroke-opacity=".5"/>
+<text x="636.0" y="236" text-anchor="middle" font-family="Inter,'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" class="pt">Navy</text>
+<text x="636.0" y="264" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="18" class="ps">#14307F</text></g></g><g class="sw" style="animation-delay:0.45s"><g class="bb" style="animation-delay:-2.7s">
+<rect x="764.0" y="40" width="200" height="160" rx="30" fill="#6FA3FF" stroke="#8FA5D8" stroke-opacity=".5"/>
+<text x="864.0" y="236" text-anchor="middle" font-family="Inter,'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" class="pt">Light blue</text>
+<text x="864.0" y="264" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="18" class="ps">#6FA3FF</text></g></g><g class="sw" style="animation-delay:0.60s"><g class="bb" style="animation-delay:-3.6s">
+<rect x="992.0" y="40" width="200" height="160" rx="30" fill="#0B1530" stroke="#8FA5D8" stroke-opacity=".5"/>
+<text x="1092.0" y="236" text-anchor="middle" font-family="Inter,'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" class="pt">Ink</text>
+<text x="1092.0" y="264" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="18" class="ps">#0B1530</text></g></g><g class="sw" style="animation-delay:0.75s"><g class="bb" style="animation-delay:-4.5s">
+<rect x="1220.0" y="40" width="200" height="160" rx="30" fill="#F6F8FC" stroke="#8FA5D8" stroke-opacity=".5"/>
+<text x="1320.0" y="236" text-anchor="middle" font-family="Inter,'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" class="pt">Mist</text>
+<text x="1320.0" y="264" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="18" class="ps">#F6F8FC</text></g></g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="330" viewBox="0 0 1500 330" role="img" aria-label="Install steps for IntelaOS">
+<style>
+.ln{animation:ln 10s ease-out infinite backwards}
+@keyframes ln{0%{opacity:0;transform:translateX(-24px)}6%,92%{opacity:1;transform:none}100%{opacity:0}}
+.cu{animation:cu 1s steps(1) infinite}@keyframes cu{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="30" y="20" width="1440" height="290" rx="22" fill="#050B22" stroke="#8FB8FF" stroke-opacity=".3"/>
+<circle cx="64" cy="52" r="7" fill="#FF6B6B"/><circle cx="88" cy="52" r="7" fill="#FFC857"/><circle cx="112" cy="52" r="7" fill="#3FE0CC"/>
+<text x="750" y="58" text-anchor="middle" font-family="Inter,'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" fill="#8FA5D8">intelaOS: terminal</text>
+<g class="ln" style="animation-delay:0.6s"><text x="70" y="130" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="24" fill="#3FE0CC">$</text><text x="102" y="130" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="24" fill="#6A87C8"># get IntelaOS</text></g><g class="ln" style="animation-delay:1.5s"><text x="70" y="172" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="24" fill="#3FE0CC">$</text><text x="102" y="172" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="24" fill="#E6EEFF">git clone [YOUR REPO URL]</text></g><g class="ln" style="animation-delay:2.4s"><text x="70" y="214" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="24" fill="#3FE0CC">$</text><text x="102" y="214" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="24" fill="#E6EEFF">cd intelaos</text></g><g class="ln" style="animation-delay:3.3s"><text x="70" y="256" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="24" fill="#3FE0CC">$</text><text x="102" y="256" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="24" fill="#6A87C8"># [YOUR BUILD STEPS]</text></g><g class="ln" style="animation-delay:4.2s"><text x="70" y="298" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="24" fill="#3FE0CC">$</text><text x="102" y="298" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="24" fill="#3FE0CC">[YOUR RUN COMMAND]</text></g>
+<rect class="cu" x="560" y="276" width="13" height="28" fill="#3FE0CC"/>
+</svg>

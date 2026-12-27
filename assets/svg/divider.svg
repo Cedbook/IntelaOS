@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="60" viewBox="0 0 1500 60" role="img" aria-label="divider">
+<defs><linearGradient id="d" x1="0" x2="1"><stop offset="0" stop-color="#19C7B4" stop-opacity="0"/><stop offset=".25" stop-color="#19C7B4"/><stop offset=".5" stop-color="#2F6BFF"/><stop offset=".75" stop-color="#6FA3FF"/><stop offset="1" stop-color="#6FA3FF" stop-opacity="0"/></linearGradient></defs>
+<style>
+.w{fill:none;stroke:url(#d);stroke-linecap:round}
+.w1{stroke-width:3;stroke-dasharray:60 20;animation:flow 3s linear infinite}
+.w2{stroke-width:2;opacity:.5;stroke-dasharray:30 30;animation:flow 5s linear infinite reverse}
+@keyframes flow{to{stroke-dashoffset:-800}}
+.dot{animation:run 4s ease-in-out infinite;fill:#3FE0CC}
+@keyframes run{0%{transform:translateX(150px);opacity:0}15%,85%{opacity:1}100%{transform:translateX(1350px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<path class="w w1" d="M0 30 C 250 5, 500 55, 750 30 S 1250 5, 1500 30"/>
+<path class="w w2" d="M0 30 C 250 55, 500 5, 750 30 S 1250 55, 1500 30"/>
+<circle class="dot" cx="0" cy="30" r="5"/>
+</svg>

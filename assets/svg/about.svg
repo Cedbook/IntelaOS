@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="304" viewBox="0 0 1500 304" role="img" aria-label="IntelaOS is a new operating system, built from scratch by two friends who wanted a computer that feels better. It brings the features other systems leave out, and does them better: faster, cleaner, and made for you.">
+<defs><clipPath id="c0"><rect class="rv" style="animation-delay:0.28s" x="40" y="16" width="1300" height="48"/></clipPath><clipPath id="c1"><rect class="rv" style="animation-delay:1.47s" x="40" y="72" width="1300" height="48"/></clipPath><clipPath id="c2"><rect class="rv" style="animation-delay:2.66s" x="40" y="128" width="1300" height="48"/></clipPath><clipPath id="c3"><rect class="rv" style="animation-delay:3.85s" x="40" y="184" width="1300" height="48"/></clipPath></defs>
+<style>
+.tx{fill:#14307F}@media (prefers-color-scheme:dark){.tx{fill:#E6EEFF}}
+.rv{animation:rv 12s steps(44,end) infinite backwards}
+@keyframes rv{0%{width:0}14%,92%{width:1300px}100%{width:0}}
+.bar{fill:#19C7B4;animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<text class="tx" x="40" y="50" clip-path="url(#c0)" font-family="Inter,'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="34" font-weight="500">IntelaOS is a new operating system, built from scratch</text><text class="tx" x="40" y="106" clip-path="url(#c1)" font-family="Inter,'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="34" font-weight="500">by two friends who wanted a computer that feels better.</text><text class="tx" x="40" y="162" clip-path="url(#c2)" font-family="Inter,'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="34" font-weight="500">It brings the features other systems leave out,</text><text class="tx" x="40" y="218" clip-path="url(#c3)" font-family="Inter,'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="34" font-weight="500">and does them better: faster, cleaner, and made for you.</text>
+</svg>
