@@ -1,16 +1,45 @@
-## this is the release of intela and intela OS v1.0.0
+<div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/svg/header-dark.svg">
+  <img src="assets/svg/header-light.svg" alt="intelaOS" width="100%">
+</picture>
 
-<img width="600" height="auto" alt="img" src="https://github.com/user-attachments/assets/6e31a21c-98e0-45e5-aaac-19a00f281c3a" />
+![status](https://img.shields.io/badge/status-[YOUR_STATUS]-19C7B4?style=for-the-badge)
+![by](https://img.shields.io/badge/by-Intela-2F6BFF?style=for-the-badge)
+![license](https://img.shields.io/badge/license-[LICENSE]-14307F?style=for-the-badge)
 
+<img src="assets/svg/divider.svg" alt="" width="100%">
 
-## these are the icon for them
-<img width="100" height="auto" alt="IMG_9700" src="https://github.com/user-attachments/assets/fd6bbfed-22f9-4306-83e4-f00f06450879" />
-<img width="100" height="auto" alt="IMG_9701" src="https://github.com/user-attachments/assets/09fff43d-29c6-41a7-b1a2-0042c7ec90bb" />
-<img width="100" height="auto" alt="IMG_9702" src="https://github.com/user-attachments/assets/0cdd2d95-f21d-46b6-b054-2794a42d1952" />
+<img src="assets/svg/title-about.svg" alt="About" height="70">
 
-<a href=""></a>
+<img src="assets/svg/about.svg" alt="IntelaOS is a new operating system, built from scratch by two friends who wanted a computer that feels better. It brings the features other systems leave out, and does them better." width="100%">
 
+<img src="assets/svg/boot.svg" alt="IntelaOS boot screen" width="100%">
 
+<img src="assets/svg/title-features.svg" alt="Features" height="70">
 
+<img src="assets/svg/features.svg" alt="IntelaOS is effortless, goes beyond the basics, and is yours to shape" width="100%">
 
+<img src="assets/svg/title-desktop.svg" alt="Desktop" height="70">
+
+<img src="assets/svg/desktop.svg" alt="The IntelaOS desktop" width="100%">
+
+<img src="assets/svg/title-install.svg" alt="Install" height="70">
+
+<img src="assets/svg/install.svg" alt="Install steps" width="100%">
+
+<img src="assets/svg/title-roadmap.svg" alt="Roadmap" height="70">
+
+<img src="assets/svg/roadmap.svg" alt="Roadmap: idea, prototype, alpha, beta, 1.0" width="100%">
+
+<img src="assets/svg/title-brand.svg" alt="Brand kit" height="70">
+
+<img src="assets/svg/palette.svg" alt="IntelaOS colors" width="100%">
+
+The mark is four rounded tiles. The top-left tile is a circle, the dot of a lowercase "i".<br>
+Wordmark: lowercase **intela** + **OS**. Type: Space Grotesk and Inter.
+
+<img src="assets/svg/footer.svg" alt="made with care by [YOUR NAME] and [FRIEND'S NAME]" width="100%">
+
+</div>
